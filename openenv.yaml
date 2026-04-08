@@ -1,0 +1,9 @@
+name: nutriplan-env
+description: Nutrition planning environment
+
+entry_point: env.nutriplan_env:NutriPlanEnv
+
+tasks:
+  - name: easy
+  - name: medium
+  - name: hard
